@@ -2,8 +2,7 @@ cask "notesy" do
   version "4.0.0"
   sha256 "6e9de940fcba0c8e80e19089b25042d04ec92f64ffdb1e4554c123b27f0900ca"
 
-  url "https://github.com/Danny2110/Notesy/releases/download/v#{version}/Notesy.app.zip",
-      verified: "github.com/Danny2110/Notesy/"
+  url "https://github.com/Danny2110/Notesy/releases/download/v#{version}/Notesy.app.zip"
   name "Notesy"
   desc "Notes app with a canvas for ideas"
   homepage "https://danny2110.github.io/Notesy/"
